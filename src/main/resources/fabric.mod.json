@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "snowmenu",
+  "version": "${version}",
+  "name": "Snow Menu",
+  "description": "Снег в меню паузы и лепка снеговиков",
+  "environment": "client",
+  "entrypoints": { "client": ["snowmenu.SnowMenuClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~1.21.10", "java": ">=21", "fabric-api": "*" }
+}
